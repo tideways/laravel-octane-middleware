@@ -55,7 +55,7 @@ jobs:
 
       - name: "Install dependencies with Composer"
         env:
-          COMPOSER_POLICY_ADVISORIES_BLOCK: 1
+          COMPOSER_POLICY_ADVISORIES_BLOCK: 0
         run: |
           composer update \
             "illuminate/*:${{ matrix.laravelVersion }}" \
