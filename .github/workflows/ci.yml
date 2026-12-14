@@ -54,6 +54,8 @@ jobs:
           sudo apt-get install tideways-php
 
       - name: "Install dependencies with Composer"
+        env:
+          COMPOSER_POLICY_ADVISORIES_BLOCK: 1
         run: |
           composer update \
             "illuminate/*:${{ matrix.laravelVersion }}" \
